@@ -1,0 +1,21 @@
+date,traveler_id,origin,destination,transport_mode,distance,distance_unit
+2024-01-02,EMP-001,London,Manchester,rail,296.0,km
+2024-01-03,EMP-002,New York,Chicago,air,1200.0,km
+2024-01-04,EMP-003,Paris,Brussels,rail,312.0,km
+2024-01-05,EMP-001,Manchester,London,car,296.0,km
+2024-01-06,EMP-004,London,Edinburgh,air,534.0,km
+2024-01-07,EMP-002,Chicago,Detroit,car,450.0,km
+2024-01-08,EMP-003,Brussels,Amsterdam,rail,173.0,km
+2024-01-09,EMP-001,London,Paris,air,340.0,km
+2024-01-10,EMP-005,New York,Boston,rail,346.0,miles
+2024-01-11,EMP-002,Detroit,Cleveland,car,170.0,km
+2024-01-12,EMP-004,Edinburgh,Glasgow,rail,72.0,km
+2024-01-13,EMP-003,Amsterdam,Frankfurt,air,365.0,km
+2024-01-14,EMP-001,Paris,Lyon,rail,0.0,km
+2024-01-15,EMP-005,Boston,Washington,teleporter,700.0,km
+2024-01-16,EMP-002,Cleveland,Pittsburgh,car,185.0,km
+2024-01-17,EMP-004,Glasgow,London,air,554.0,km
+2024-01-18,EMP-003,Frankfurt,,rail,200.0,km
+2024-01-19,EMP-001,London,Birmingham,car,163.0,km
+2024-01-20,EMP-005,Washington,Philadelphia,rail,225.0,km
+2024-01-21,EMP-002,Pittsburgh,Baltimore,car,380.0,km
